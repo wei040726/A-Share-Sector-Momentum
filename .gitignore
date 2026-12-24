@@ -1,0 +1,17 @@
+# Local data and generated runs
+data/raw/
+data/processed/
+output/
+*.log
+_check.txt
+# Environments and local settings
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
